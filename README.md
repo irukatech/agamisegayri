@@ -1,2 +1,1 @@
-"# xld-oaossdas" 
 "# tezcan-siktim" 
